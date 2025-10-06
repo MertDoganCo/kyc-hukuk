@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYC Hukuk - SEO Analizi ve Stratejik Yol Haritası | More Dijital Ajans</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Slate 900 */
+            color: #cbd5e1; /* Slate 300 */
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #f59e0b, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card {
+            background-color: #1e293b; /* Slate 800 */
+            border: 1px solid #334155; /* Slate 700 */
+            border-radius: 0.75rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .progress-bar-container {
+            background-color: #334155; /* Slate 700 */
+            border-radius: 9999px;
+            overflow: hidden;
+        }
+        .progress-bar {
+            height: 100%;
+            border-radius: 9999px;
+            text-align: right;
+            padding-right: 0.5rem;
+            color: #0f172a;
+            font-weight: bold;
+            transition: width 1.5s ease-in-out;
+        }
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .score-circle-inner {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #1e293b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .pill {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+        .critical-pill { background-color: #991b1b; color: #fecaca; }
+        .warning-pill { background-color: #9a3412; color: #fed7aa; }
+        .success-pill { background-color: #166534; color: #dcfce7; }
+
+        /* Scrollbar styles */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1e293b; }
+        ::-webkit-scrollbar-thumb { background: #475569; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Nav -->
+    <header class="bg-slate-900/80 backdrop-blur-sm sticky top-0 z-50 border-b border-slate-700">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-xl font-bold text-white">
+                    <span class="font-light">KYC Hukuk SEO Raporu /</span> More Dijital Ajans
+                </h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#genel-bakis" class="text-slate-300 hover:text-amber-400 transition">Genel Bakış</a>
+                <a href="#kritik-sorunlar" class="text-slate-300 hover:text-amber-400 transition">Kritik Sorunlar</a>
+                <a href="#eylem-plani" class="text-slate-300 hover:text-amber-400 transition">Eylem Planı</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 md:py-20">
+
+        <!-- Hero Section -->
+        <section class="text-center mb-20">
+            <h1 class="text-4xl md:text-6xl font-black text-white leading-tight">
+                <span class="gradient-text">Dijital Liderlik İçin</span><br/>Stratejik SEO Yol Haritası
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-slate-400 max-w-3xl mx-auto">
+                kychukuk.com web sitesinin mevcut durum analizi, tespit edilen kritik eksiklikler ve potansiyelini en üst düzeye çıkaracak 3 aşamalı eylem planı.
+            </p>
+             <p class="mt-4 text-sm text-slate-500">Rapor Tarihi: 07.10.2025</p>
+        </section>
+
+        <!-- Section 1: Genel Bakış -->
+        <section id="genel-bakis" class="mb-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">1. Genel Değerlendirme ve Mevcut Durum</h2>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="card p-8">
+                    <h3 class="text-xl font-bold text-white mb-4">Genel SEO Puanı</h3>
+                    <div class="flex justify-center mb-6">
+                        <div class="score-circle" style="background: conic-gradient(#f59e0b 70%, #334155 70%);">
+                            <div class="score-circle-inner">
+                                <span class="text-4xl font-black gradient-text">70%</span>
+                                <span class="text-sm text-slate-400">On-Page Score</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-slate-400">
+                        Bu skor, temel bir altyapının varlığını gösterse de, kritik alanlardaki zayıflıklar nedeniyle potansiyelin altında kalmaktadır. Özellikle dış faktörler ve link yapısı gibi önemli metriklerdeki düşük puanlar, büyümenin önündeki en büyük engellerdir.
+                    </p>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-semibold text-white">Sayfa Kalitesi</span>
+                            <span class="font-bold text-lg text-amber-400">60%</span>
+                        </div>
+                        <div class="progress-bar-container h-4">
+                            <div class="progress-bar bg-amber-500" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-semibold text-white">Link Yapısı</span>
+                            <span class="font-bold text-lg text-red-500">48%</span>
+                        </div>
+                        <div class="progress-bar-container h-4">
+                            <div class="progress-bar bg-red-500" style="width: 48%;"></div>
+                        </div>
+                    </div>
+                     <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-semibold text-white">Meta Veri & Yapı</span>
+                            <span class="font-bold text-lg text-amber-400">85%</span>
+                        </div>
+                        <div class="progress-bar-container h-4">
+                             <div class="progress-bar bg-amber-500" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-semibold text-white">Dış Faktörler (Otorite)</span>
+                            <span class="font-bold text-lg text-red-600">12%</span>
+                        </div>
+                        <div class="progress-bar-container h-4">
+                            <div class="progress-bar bg-red-600" style="width: 12%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Kritik Sorunlar -->
+        <section id="kritik-sorunlar" class="mb-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">2. Tespit Edilen Kritik Sorunlar</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Teknik SEO Card -->
+                <div class="card p-6">
+                    <div class="flex items-center mb-4">
+                        <span class="critical-pill mr-3">Teknik SEO</span>
+                        <h3 class="text-xl font-bold text-white">Site Hızı ve Altyapı</h3>
+                    </div>
+                    <ul class="space-y-4 text-slate-300">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div><strong class="text-white">Mobil Performans (64/100):</strong> Site mobil cihazlarda çok yavaş. Google için en önemli sıralama faktörlerinden biri.</div>
+                        </li>
+                        <li class="flex items-start">
+                             <svg class="w-5 h-5 mr-3 text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div><strong class="text-white">LCP (6.9 sn):</strong> Ana içeriğin yüklenmesi ideal sürenin (2.5 sn) neredeyse 3 katı. Kullanıcılar beklemez.</div>
+                        </li>
+                        <li class="flex items-start">
+                             <svg class="w-5 h-5 mr-3 text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div><strong class="text-white">Kod Kirliliği:</strong> WordPress teması, kullanılmayan CSS ve JS dosyaları yükleyerek siteyi yavaşlatıyor.</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Sayfa İçi SEO Card -->
+                <div class="card p-6">
+                    <div class="flex items-center mb-4">
+                        <span class="warning-pill mr-3">Sayfa İçi SEO</span>
+                        <h3 class="text-xl font-bold text-white">İçerik ve Yapılandırma</h3>
+                    </div>
+                     <ul class="space-y-4 text-slate-300">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-amber-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            <div><strong class="text-white">Meta Açıklama Yok:</strong> En kritik hata! Arama sonuçlarında kullanıcıları tıklamaya teşvik eden metin eksik.</div>
+                        </li>
+                        <li class="flex items-start">
+                           <svg class="w-5 h-5 mr-3 text-amber-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            <div><strong class="text-white">Görsel SEO Zafiyeti:</strong> Görsellerde alt metin (alt text) yok. Google görselleri "okuyamıyor".</div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-amber-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            <div><strong class="text-white">İçerik Yapısı Sorunu:</strong> Metinler anlamsal olarak paragraf (`<p>`) etiketleri ile ayrılmamış.</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Sayfa Dışı SEO Card -->
+                <div class="card p-6">
+                    <div class="flex items-center mb-4">
+                        <span class="critical-pill mr-3">Sayfa Dışı SEO</span>
+                         <h3 class="text-xl font-bold text-white">Otorite ve Güven</h3>
+                    </div>
+                     <ul class="space-y-4 text-slate-300">
+                        <li class="flex items-start">
+                             <svg class="w-5 h-5 mr-3 text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div><strong class="text-white">Backlink Eksikliği:</strong> Sadece 4 adet referans linki var. Bu, Google'a "bu siteye kimse güvenmiyor" mesajı verir.</div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div><strong class="text-white">Sıfıra Yakın Otorite:</strong> Hukuk gibi rekabetçi bir alanda, dijital otorite olmadan üst sıralara çıkmak imkansızdır.</div>
+                        </li>
+                         <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-red-400 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div><strong class="text-white">Güven Sinyali Yok:</strong> Güvenilir kaynaklardan referans alınmadığı için Google sitenizi riskli ve değersiz olarak görebilir.</div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 3: Eylem Planı -->
+        <section id="eylem-plani">
+            <h2 class="text-3xl font-bold text-white text-center mb-4">3. Stratejik Çözüm: 3 Aşamalı Eylem Planı</h2>
+            <p class="text-center text-slate-400 max-w-2xl mx-auto mb-12">KYC Hukuk'u dijital alanda lider bir konuma taşımak için önerdiğimiz, sonuç odaklı ve bütünsel yaklaşım.</p>
+            
+            <div class="space-y-8 md:space-y-12">
+
+                <!-- Aşama 1 -->
+                <div class="card md:flex items-center overflow-hidden">
+                    <div class="md:w-1/3 bg-slate-900/50 p-8 text-center flex flex-col justify-center h-full">
+                        <span class="text-6xl font-black gradient-text">1</span>
+                        <h3 class="text-2xl font-bold text-white mt-2">Teknik Temelin Yeniden İnşası</h3>
+                        <p class="text-amber-400 font-semibold mt-1">Özel HTML Yapıya Geçiş</p>
+                    </div>
+                    <div class="md:w-2/3 p-8">
+                        <p class="text-slate-300 mb-4">
+                            Mevcut WordPress sitesinin getirdiği teknik yük ve yavaşlık sorunlarını kökünden çözmek için sitenin baştan, temiz ve optimize edilmiş bir kod yapısıyla özel HTML/CSS/JS web sitesi olarak yeniden inşa edilmesini öneriyoruz.
+                        </p>
+                        <div class="grid sm:grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center bg-slate-700/50 p-3 rounded-lg"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg> Maksimum Hız ve Performans</div>
+                            <div class="flex items-center bg-slate-700/50 p-3 rounded-lg"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> Tam SEO Kontrolü</div>
+                            <div class="flex items-center bg-slate-700/50 p-3 rounded-lg"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6.364-8.364l-.707-.707M6.343 6.343l-.707.707m12.728 0l.707.707M17.657 17.657l.707-.707M12 21a9 9 0 100-18 9 9 0 000 18z"></path></svg> Yüksek Güvenlik</div>
+                            <div class="flex items-center bg-slate-700/50 p-3 rounded-lg"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h5V4H4zm0 0l5 5m-5 0v-5h5v5H4zM15 4v5h5V4h-5zm0 0l5 5m-5 0v-5h5v5h-5zM4 15v5h5v-5H4zm0 0l5 5m-5 0v-5h5v5H4zm11 0v5h5v-5h-5zm0 0l5 5m-5 0v-5h5v5h-5z"></path></svg> Düşük Bakım Maliyeti</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aşama 2 -->
+                 <div class="card md:flex flex-row-reverse items-center overflow-hidden">
+                    <div class="md:w-1/3 bg-slate-900/50 p-8 text-center flex flex-col justify-center h-full">
+                        <span class="text-6xl font-black gradient-text">2</span>
+                        <h3 class="text-2xl font-bold text-white mt-2">Detaylı Sayfa İçi Optimizasyon</h3>
+                        <p class="text-amber-400 font-semibold mt-1">İçerik ve Anlamlandırma</p>
+                    </div>
+                    <div class="md:w-2/3 p-8">
+                        <p class="text-slate-300 mb-4">
+                           Yeni ve hızlı altyapı üzerine, tüm içeriği Google'ın ve kullanıcıların en seveceği şekilde, SEO standartlarına uygun olarak yeniden yapılandıracağız. Hedefimiz, her bir sayfanın amacını ve hedefini netleştirmektir.
+                        </p>
+                        <ul class="space-y-3 text-slate-300">
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Hedef odaklı anahtar kelime stratejisi oluşturma.</li>
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Tüm sayfalar için özel meta başlık ve açıklamalar yazma.</li>
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Anlamsal başlık hiyerarşisi (H1, H2, H3) kurma.</li>
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Schema (Yapısal Veri) ile Google'a "Hukuk Bürosu" olduğunuzu anlatma.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Aşama 3 -->
+                <div class="card md:flex items-center overflow-hidden">
+                    <div class="md:w-1/3 bg-slate-900/50 p-8 text-center flex flex-col justify-center h-full">
+                        <span class="text-6xl font-black gradient-text">3</span>
+                        <h3 class="text-2xl font-bold text-white mt-2">Otorite İnşası ve Pazarlama</h3>
+                        <p class="text-amber-400 font-semibold mt-1">Off-Page SEO & Link İnşası</p>
+                    </div>
+                    <div class="md:w-2/3 p-8">
+                        <p class="text-slate-300 mb-4">
+                           Teknik ve içerik olarak kusursuz hale getirdiğimiz siteyi, Google'ın gözünde sektörde bir otorite haline getirecek ve güvenilirliğini artıracak adımları atacağız. Bu, uzun vadeli ve kalıcı başarının anahtarıdır.
+                        </p>
+                        <ul class="space-y-3 text-slate-300">
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Güvenilir hukuk dizinlerine ve baro listelerine kayıt.</li>
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Müvekkil adaylarının aradığı sorulara yanıt veren blog içerikleri üretme.</li>
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Saygın haber siteleri ve hukuk portallarından referans linkler (backlink) alma.</li>
+                           <li class="flex items-center"><svg class="w-5 h-5 mr-3 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Marka bilinirliğini artırarak dijital otoriteyi zirveye taşıma.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="border-t border-slate-700 mt-20">
+        <div class="container mx-auto px-6 py-8 text-center text-slate-400">
+             <h3 class="text-2xl font-bold text-white mb-4">Sonraki Adımlar</h3>
+             <p class="max-w-3xl mx-auto mb-6">
+                 Bu yol haritasını hayata geçirmek ve KYC Avukatlık Ortaklığı'nı dijitalde lider bir marka yapmak için sizinle birlikte çalışmayı heyecanla bekliyoruz.
+             </p>
+            <p class="text-lg font-semibold text-white">More Dijital Ajans</p>
+            <p class="text-sm">&copy; 2025 - Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll-to-top button -->
+    <button id="to-top-button" title="Go To Top"
+        class="hidden fixed z-50 bottom-10 right-10 p-4 border-0 w-14 h-14 rounded-full shadow-md bg-amber-500 hover:bg-amber-600 text-white text-lg font-semibold transition-all duration-300">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+            <path d="M12 4l8 8h-6v8h-4v-8H4l8-8z" />
+        </svg>
+    </button>
+    
+    <script>
+        // Scroll to top button functionality
+        var toTopButton = document.getElementById('to-top-button');
+        window.onscroll = function () {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                toTopButton.classList.remove("hidden");
+            } else {
+                toTopButton.classList.add("hidden");
+            }
+        };
+        toTopButton.onclick = function (e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
